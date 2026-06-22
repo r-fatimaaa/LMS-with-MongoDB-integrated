@@ -6,7 +6,7 @@ import com.mongodb.client.MongoDatabase;
 
 public class MongoDBConfig {
     // CHANGE THIS TO YOUR DATABASE NAME!
-    private static final String DATABASE_NAME = "library_management";
+    private static final String DATABASE_NAME = "SP26_DB_LMS";
     private static final String CONNECTION_STRING = "mongodb://localhost:27017";
     
     private static MongoClient mongoClient;
