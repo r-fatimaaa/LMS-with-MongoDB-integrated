@@ -1,0 +1,32 @@
+# Compiled files
+target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Maven
+.mvn/
+.m2/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# MongoDB data (if any)
+data/
+
+# Backup files
+*.bak
+*.tmp
+
+# Application properties with passwords
+application.properties
